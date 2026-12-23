@@ -104,11 +104,11 @@
 
   .viewport{flex:1 1 auto;min-height:0;overflow:hidden;position:relative;touch-action:pan-y}
   .track{display:flex;height:100%;transition:transform .6s cubic-bezier(.3,.9,.3,1)}
-  .page{flex:0 0 100%;width:100%;height:100%;padding:34px 30px 6px;display:flex;flex-direction:column;align-items:center;text-align:center;overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .page{flex:0 0 100%;width:100%;height:100%;padding:30px 22px 6px;display:flex;flex-direction:column;align-items:center;text-align:center;overflow-y:auto;-webkit-overflow-scrolling:touch}
   .script{font-family:var(--script);font-weight:normal;color:var(--red);line-height:1}
-  .page h2{font-size:clamp(34px,10vw,44px)}
-  .page p{font-size:clamp(14.5px,4vw,16px);line-height:1.55;color:#5b4232}
-  .kicker{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#7c6a3a;margin-bottom:4px}
+  .page h2{font-size:clamp(38px,11vw,48px)}
+  .page p{font-size:clamp(17px,4.7vw,19px);line-height:1.5;color:#5b4232}
+  .kicker{font-size:13px;letter-spacing:3.5px;text-transform:uppercase;color:#7c6a3a;margin-bottom:4px}
   .flourish{width:120px;height:14px;margin:8px auto 10px;display:block;flex:0 0 auto}
 
   .p1{justify-content:center}
@@ -116,33 +116,33 @@
   .p1 .is{font-style:italic;color:#8a6a52}
   .ornament{width:min(44%,150px);height:auto;margin:4px 0 0;filter:drop-shadow(0 10px 16px rgba(255,122,24,.35));animation:sway 4s ease-in-out infinite;transform-origin:50% 0;flex:0 0 auto}
   @keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
-  .gift-line{font-family:var(--script);color:var(--green);font-size:clamp(30px,8.6vw,38px);line-height:1.05;margin-top:6px}
+  .gift-line{font-family:var(--script);color:var(--green);font-size:clamp(36px,10vw,44px);line-height:1.05;margin-top:6px}
   .swash{width:170px;height:16px;margin-top:-2px;flex:0 0 auto}
   .swash path{stroke:var(--fire1);stroke-width:2.2;fill:none;stroke-linecap:round}
-  .p1 .hint{margin-top:14px;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#b0927a;animation:nudge 1.8s ease-in-out infinite}
+  .p1 .hint{margin-top:14px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#b0927a;animation:nudge 1.8s ease-in-out infinite}
   @keyframes nudge{50%{transform:translateX(6px)}}
 
   .steps{list-style:none;width:100%;margin-top:2px;position:relative;text-align:left}
   .steps::before{content:"";position:absolute;left:20px;top:24px;bottom:24px;border-left:1.5px dashed rgba(201,154,28,.75)}
-  .steps li{display:flex;align-items:flex-start;padding:7px 0;position:relative}
+  .steps li{display:flex;align-items:flex-start;padding:6px 0;position:relative}
   .steps .ic{flex:0 0 40px;width:40px;height:40px;margin-right:14px;border-radius:50%;background:#fbf4e6;border:1.5px solid var(--gold-dark);display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
   .steps .ic svg{width:22px;height:22px;fill:none;stroke:var(--red);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-  .page .steps p{font-size:14px;line-height:1.4}
-  .steps strong{font-family:var(--script);font-weight:normal;color:var(--red-dark);display:block;font-size:24px;line-height:1.05}
+  .page .steps p{font-size:clamp(16px,4.4vw,17.5px);line-height:1.4}
+  .steps strong{font-family:var(--script);font-weight:normal;color:var(--red-dark);display:block;font-size:clamp(26px,7.4vw,30px);line-height:1.05;margin-bottom:2px}
 
-  .blow{width:min(66%,210px);height:auto;margin:0 0 4px;flex:0 0 auto}
+  .blow{width:min(56%,180px);height:auto;margin:0 0 4px;flex:0 0 auto}
   .glow{animation:glow 1.6s ease-in-out infinite alternate}
   @keyframes glow{to{opacity:.55}}
-  .teacher-sub{font-variant:small-caps;letter-spacing:1px;color:#7c6a3a;margin:4px 0 8px;font-size:16px}
-  .words{margin-top:12px;font-family:var(--script);font-size:clamp(21px,6vw,25px);color:var(--green);line-height:1.35}
+  .teacher-sub{font-variant:small-caps;letter-spacing:1px;color:#7c6a3a;margin:4px 0 8px;font-size:19px}
+  .words{margin-top:12px;font-family:var(--script);font-size:clamp(25px,7vw,29px);color:var(--green);line-height:1.35}
   .words i{font-style:normal;color:var(--gold-dark);font-size:13px;margin:0 7px;vertical-align:middle}
 
   .atelier{width:min(44%,140px);height:auto;margin:0 0 4px;flex:0 0 auto}
-  .page h2.place{font-size:clamp(30px,8.6vw,38px)}
-  .page .addr{font-size:16px;color:var(--ink)}
+  .page h2.place{font-size:clamp(36px,10vw,44px)}
+  .page .addr{font-size:clamp(18px,5vw,20px);color:var(--ink)}
   .addr small{display:block;font-size:12px;color:#a08a72;font-style:italic;line-height:1.3}
   .page .when{font-style:italic;margin-top:10px}
-  .page .enjoy{margin-top:auto;padding-top:10px;font-family:var(--script);font-size:clamp(34px,10vw,42px);color:var(--red);line-height:1.05}
+  .page .enjoy{margin-top:auto;padding-top:10px;font-family:var(--script);font-size:clamp(38px,11vw,46px);color:var(--red);line-height:1.05}
   .enjoy span{display:inline-block;animation:twirl 2.4s ease-in-out infinite}
   @keyframes twirl{50%{transform:rotate(12deg) scale(1.15)}}
 
@@ -278,7 +278,7 @@
               </svg>
               <h2 class="script place">Atelier GlasEntertainer</h2>
               <svg class="flourish" viewBox="0 0 120 14" aria-hidden="true"><path d="M2 7 C25 -1 40 15 54 7" stroke="#c99a1c" fill="none" stroke-width="1.2" stroke-linecap="round"/><path d="M118 7 C95 -1 80 15 66 7" stroke="#c99a1c" fill="none" stroke-width="1.2" stroke-linecap="round"/><path d="M60 2 L65 7 L60 12 L55 7Z" fill="#c8102e"/></svg>
-              <p class="addr">Waterstraat 7A1<br>6651 AA Beneden Leeuwen<small>(workshop location, not a postal address)</small></p>
+              <p class="addr">Waterstraat 7A1<br>6651 AA Beneden Leeuwen</p>
               <p class="when">We'll pick a date together<br>from Willem's agenda</p>
               <p class="enjoy">Enjoy your present! <span>🎁</span></p>
             </section>
